@@ -1,0 +1,15 @@
+Confusion Matrix:
+[[135191  27348   5131]
+ [     0      0      0]
+ [     0      0      0]]
+
+Classification Report:
+                 precision    recall  f1-score   support
+
+     background       1.00      0.81      0.89    167670
+    residential       0.00      0.00      0.00         0
+public_facility       0.00      0.00      0.00         0
+
+       accuracy                           0.81    167670
+      macro avg       0.33      0.27      0.30    167670
+   weighted avg       1.00      0.81      0.89    167670
